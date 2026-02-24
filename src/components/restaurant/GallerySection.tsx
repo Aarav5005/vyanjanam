@@ -76,7 +76,7 @@ const GallerySection = () => {
     : galleryImages.filter(img => img.category === filter);
 
   return (
-    <section id="gallery" className="py-24 px-4 relative overflow-hidden">
+    <section id="gallery" className="py-24 px-4 relative overflow-hidden scroll-mt-14">
       <div className="max-w-7xl mx-auto">
         {/* Section header */}
         <div className="text-center mb-12">
@@ -123,6 +123,8 @@ const GallerySection = () => {
               <img
                 src={image.src}
                 alt={image.alt}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover aspect-square transition-transform duration-700 group-hover:scale-110"
                 style={{ aspectRatio: index % 5 === 0 ? "1/2" : "1/1" }}
               />

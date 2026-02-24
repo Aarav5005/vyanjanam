@@ -59,7 +59,7 @@ const ReservationSection = () => {
   const guestOptions = ["1", "2", "3", "4", "5", "6", "7", "8", "10+"];
 
   return (
-    <section id="reservation" className="py-24 px-4 relative overflow-hidden bg-charcoal-light/50">
+    <section id="reservation" className="py-24 px-4 relative overflow-hidden bg-charcoal-light/50 scroll-mt-14">
       {/* Background decorations */}
       <div className="absolute top-0 left-1/4 w-96 h-96 bg-radial-gold opacity-10" />
       <div className="absolute bottom-0 right-1/4 w-64 h-64 bg-radial-gold opacity-10" />

@@ -2,7 +2,7 @@ import { Heart, Users, Leaf } from "lucide-react";
 
 const AboutSection = () => {
   return (
-    <section id="about" className="py-24 px-4 relative overflow-hidden">
+    <section id="about" className="py-24 px-4 relative overflow-hidden scroll-mt-14">
       {/* Background decoration */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-radial-gold opacity-20" />
       <div className="absolute bottom-0 left-0 w-64 h-64 bg-radial-gold opacity-10" />
@@ -73,6 +73,8 @@ const AboutSection = () => {
                 <img 
                   src="https://images.unsplash.com/photo-1630383249896-424e482df921?q=80&w=1000" 
                   alt="Traditional South Indian Thali" 
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                 />
               </div>

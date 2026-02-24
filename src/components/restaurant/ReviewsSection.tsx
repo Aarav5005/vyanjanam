@@ -82,7 +82,7 @@ const ReviewsSection = () => {
   };
 
   return (
-    <section id="reviews" className="py-24 px-4 relative overflow-hidden bg-charcoal-light/50">
+    <section id="reviews" className="py-24 px-4 relative overflow-hidden bg-charcoal-light/50 scroll-mt-14">
       {/* Background decoration */}
       <div className="absolute top-1/4 left-0 w-64 h-64 bg-radial-gold opacity-10" />
       <div className="absolute bottom-1/4 right-0 w-96 h-96 bg-radial-gold opacity-10" />

@@ -50,7 +50,7 @@ const CuisineSection = () => {
   const [hoveredItem, setHoveredItem] = useState<number | null>(null);
 
   return (
-    <section id="cuisine" className="py-24 px-4 relative overflow-hidden bg-charcoal-light/50">
+    <section id="cuisine" className="py-24 px-4 relative overflow-hidden bg-charcoal-light/50 scroll-mt-14">
       {/* Background elements */}
       <div className="absolute inset-0 bg-radial-gold opacity-10" />
 
@@ -87,6 +87,8 @@ const CuisineSection = () => {
                 <img
                   src={item.image}
                   alt={item.name}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 {/* Overlay gradient */}

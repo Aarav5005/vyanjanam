@@ -19,7 +19,7 @@ const LocationSection = () => {
   const today = new Date().toLocaleDateString("en-US", { weekday: "long" });
 
   return (
-    <section id="location" className="py-24 px-4 relative overflow-hidden">
+    <section id="location" className="py-24 px-4 relative overflow-hidden scroll-mt-14">
       <div className="max-w-7xl mx-auto">
         {/* Section header */}
         <div className="text-center mb-16">
@@ -40,14 +40,14 @@ const LocationSection = () => {
           {/* Map embed */}
           <div className="rounded-2xl overflow-hidden border-2 border-primary/20 shadow-2xl shadow-primary/10 aspect-[4/3] lg:aspect-auto lg:min-h-[500px]">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3578.1234567890123!2d72.9876543210987!3d26.2876543210987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zVllBTkpBTkFN!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3578.4823!2d73.0272376!3d26.2912!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x394018c745555555%3A0x0!2sSardarpura%2C%20Jodhpur%2C%20Rajasthan%20342003!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
               width="100%"
               height="100%"
-              style={{ border: 0, filter: "invert(90%) hue-rotate(180deg)" }}
+              style={{ border: 0, filter: "invert(90%) hue-rotate(180deg) saturate(0.8)" }}
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="VYANJANAM Location"
+              title="VYANJANAM Location - Sardarpura, Jodhpur"
             />
           </div>
 
